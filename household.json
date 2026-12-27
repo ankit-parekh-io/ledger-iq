@@ -1,0 +1,18 @@
+{
+ "household":"River household",
+ "risk":"Cautious",
+ "goal":"Study fund",
+ "target":70000,
+ "income":90000,
+ "essentials":62000,
+ "minimum":8000,
+ "debt":80000,
+ "reserve":40000,
+ "fund":0,
+ "events":[
+   {"name":"Starting budget","pay":0,"cost":0,"once":0},
+   {"name":"Move to a new home","pay":0,"cost":12000,"once":8000},
+   {"name":"New job","pay":24000,"cost":0,"once":0},
+   {"name":"Unexpected repair","pay":0,"cost":0,"once":40000}
+ ]
+}
