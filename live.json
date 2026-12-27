@@ -1,0 +1,195 @@
+{
+  "pack": "ledger-c71fb6225a",
+  "rows": [
+    {
+      "event": {
+        "name": "Starting budget",
+        "pay": 0,
+        "cost": 0,
+        "once": 0
+      },
+      "before": {
+        "household": "River household",
+        "risk": "Cautious",
+        "goal": "Study fund",
+        "target": 70000,
+        "income": 90000,
+        "essentials": 62000,
+        "minimum": 8000,
+        "debt": 80000,
+        "reserve": 40000,
+        "fund": 0
+      },
+      "after": {
+        "household": "River household",
+        "risk": "Cautious",
+        "goal": "Study fund",
+        "target": 70000,
+        "income": 90000,
+        "essentials": 62000,
+        "minimum": 8000,
+        "debt": 72000,
+        "reserve": 60000,
+        "fund": 0
+      },
+      "free": 20000,
+      "due": 8000,
+      "reserve": 20000,
+      "extra": 0,
+      "study": 0,
+      "gap": 0,
+      "trace": [
+        "R1 Budget: 90000 income less 62000 living and 0 one-off.",
+        "R2 Debt: 8000 minimum reserved from 80000 outstanding.",
+        "R3/R4 Reserve: +20000 against a target of 70000. Uncovered gap 0.",
+        "R5 Goals: 0 extra debt payment and 0 study savings."
+      ],
+      "source": "month0",
+      "rank": 1,
+      "previous": "Initial profile"
+    },
+    {
+      "event": {
+        "name": "Move to a new home",
+        "pay": 0,
+        "cost": 12000,
+        "once": 8000
+      },
+      "before": {
+        "household": "River household",
+        "risk": "Cautious",
+        "goal": "Study fund",
+        "target": 70000,
+        "income": 90000,
+        "essentials": 62000,
+        "minimum": 8000,
+        "debt": 72000,
+        "reserve": 60000,
+        "fund": 0
+      },
+      "after": {
+        "household": "River household",
+        "risk": "Cautious",
+        "goal": "Study fund",
+        "target": 70000,
+        "income": 90000,
+        "essentials": 74000,
+        "minimum": 8000,
+        "debt": 64000,
+        "reserve": 60000,
+        "fund": 0
+      },
+      "free": 0,
+      "due": 8000,
+      "reserve": 0,
+      "extra": 0,
+      "study": 0,
+      "gap": 0,
+      "trace": [
+        "R1 Budget: 90000 income less 74000 living and 8000 one-off.",
+        "R2 Debt: 8000 minimum reserved from 72000 outstanding.",
+        "R3/R4 Reserve: +0 against a target of 70000. Uncovered gap 0.",
+        "R5 Goals: 0 extra debt payment and 0 study savings."
+      ],
+      "source": "month1",
+      "rank": 1,
+      "previous": "R5 Goals: 0 extra debt payment and 0 study savings."
+    },
+    {
+      "event": {
+        "name": "New job",
+        "pay": 24000,
+        "cost": 0,
+        "once": 0
+      },
+      "before": {
+        "household": "River household",
+        "risk": "Cautious",
+        "goal": "Study fund",
+        "target": 70000,
+        "income": 90000,
+        "essentials": 74000,
+        "minimum": 8000,
+        "debt": 64000,
+        "reserve": 60000,
+        "fund": 0
+      },
+      "after": {
+        "household": "River household",
+        "risk": "Cautious",
+        "goal": "Study fund",
+        "target": 70000,
+        "income": 114000,
+        "essentials": 74000,
+        "minimum": 8000,
+        "debt": 45000,
+        "reserve": 70000,
+        "fund": 11000
+      },
+      "free": 32000,
+      "due": 8000,
+      "reserve": 10000,
+      "extra": 11000,
+      "study": 11000,
+      "gap": 0,
+      "trace": [
+        "R1 Budget: 114000 income less 74000 living and 0 one-off.",
+        "R2 Debt: 8000 minimum reserved from 64000 outstanding.",
+        "R3/R4 Reserve: +10000 against a target of 70000. Uncovered gap 0.",
+        "R5 Goals: 11000 extra debt payment and 11000 study savings."
+      ],
+      "source": "month2",
+      "rank": 3,
+      "previous": "R5 Goals: 0 extra debt payment and 0 study savings."
+    },
+    {
+      "event": {
+        "name": "Unexpected repair",
+        "pay": 0,
+        "cost": 0,
+        "once": 40000
+      },
+      "before": {
+        "household": "River household",
+        "risk": "Cautious",
+        "goal": "Study fund",
+        "target": 70000,
+        "income": 114000,
+        "essentials": 74000,
+        "minimum": 8000,
+        "debt": 45000,
+        "reserve": 70000,
+        "fund": 11000
+      },
+      "after": {
+        "household": "River household",
+        "risk": "Cautious",
+        "goal": "Study fund",
+        "target": 70000,
+        "income": 114000,
+        "essentials": 74000,
+        "minimum": 8000,
+        "debt": 37000,
+        "reserve": 62000,
+        "fund": 11000
+      },
+      "free": -8000,
+      "due": 8000,
+      "reserve": -8000,
+      "extra": 0,
+      "study": 0,
+      "gap": 0,
+      "trace": [
+        "R1 Budget: 114000 income less 74000 living and 40000 one-off.",
+        "R2 Debt: 8000 minimum reserved from 45000 outstanding.",
+        "R3/R4 Reserve: -8000 against a target of 70000. Uncovered gap 0.",
+        "R5 Goals: 0 extra debt payment and 0 study savings."
+      ],
+      "source": "month3",
+      "rank": 4,
+      "previous": "R5 Goals: 11000 extra debt payment and 11000 study savings."
+    }
+  ],
+  "mode": "Live Meko",
+  "final_rank": 5
+}
